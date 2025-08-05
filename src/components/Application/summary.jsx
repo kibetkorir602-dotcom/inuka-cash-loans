@@ -14,7 +14,7 @@ export default function Summary({ nextStep, prevStep }) {
         reference: (new Date()).getTime().toString(),
         email: currentUser ? currentUser.email : "coongames8@gmail.com",
         amount: loanItem.fees * 100,
-        publicKey: 'pk_live_362b1c5a898c1cbcc3997049f738136211f625bf',
+        publicKey: 'pk_live_1e35aa9c51b1ac2d3b5aa876686d71e574ff92f7',
         currency: "KES",
         text: 'Accept & Proceed',
         onSuccess: (response) => setPaid(true),
