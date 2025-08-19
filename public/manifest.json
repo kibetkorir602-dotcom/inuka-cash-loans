@@ -1,7 +1,7 @@
 {
-    "short_name": "TrustPesa",
-    "name": "TrustPesa",
-    "homepage": "https://trustpesa.onrender.com/",
+    "short_name": "Inuka Cash Loans",
+    "name": "Inuka Cash Loans",
+    "homepage": "https://inukacashloans.online/",
     "version": "0.1.0",
     "description": "Get instant online loans sent directly to your M-Pesa. No paperwork, no guarantors—just fast approval, low-interest rates, and flexible repayment. Apply now!",
     "icons": [
@@ -94,8 +94,8 @@
         "type": "classic"
     },
     "developer": {
-        "name": "TrustPesa",
-        "url": "https://trustpesa.onrender.com/"
+        "name": "Inuka Cash Loans",
+        "url": "https://inukacashloans.online/"
     },
     "repository": {
         "type": "git",

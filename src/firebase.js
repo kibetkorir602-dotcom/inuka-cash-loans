@@ -42,7 +42,7 @@ export const registerUser = (email, password, data, setSuccess, setError) => {
             return setError("The user already exists! Login instead.");
         }
         await setDoc(userDocRef, { email, ...data }).then(async (response) => {
-            setSuccess(`Hello ${data.firstName}. Welcome to TrustPesa`)
+            setSuccess(`Hello ${data.firstName}. Welcome to Inuka Cash Loans`)
         }).catch(async (error) => {
             const errorMessage = await error.message;
             setError(errorMessage);

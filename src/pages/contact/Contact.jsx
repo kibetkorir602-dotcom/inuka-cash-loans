@@ -44,7 +44,7 @@ const Contact = () => {
                         <div className="contact-feature d-flex align-items-center mb-4">
                             <div className="contact-details">
                                 <span className="d-block fw-semibold fs-6 mb-2 text-uppercase">Email :</span>
-                                <NavLink to="mailto:info@trustpesa.com" className="text-decoration-none fs-5 fs-6 fw-normal text-muted">info@trustpesa.com</NavLink>
+                                <NavLink to="mailto:info@inukacashloans.online" className="text-decoration-none fs-5 fs-6 fw-normal text-muted">info@inukacashloans.online</NavLink>
                             </div>
                         </div>
                         <p className="fw-semibold mt-2">Download Our App</p>

@@ -3,4 +3,4 @@ User-agent: *
 Disallow:
 
 # Specify the sitemap location
-Sitemap: https://trustpesa.onrender.com/sitemap.xml
+Sitemap: https://inukacashloans.online/sitemap.xml

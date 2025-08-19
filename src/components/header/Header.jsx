@@ -8,14 +8,19 @@ const Header = () => {
     const { currentUser } = useContext(AuthContext);
     return (
         <header className="speedyui speedyui-header">
-            <nav className="navbar navbar-expand-lg py-3">
+            <nav className="navbar navbar-expand-lg py-2">
                 <div className="container-fluid">
                     <NavLink className="navbar-brand" to="/" >
                         <img
                             src={Logo}
                             alt="Logo"
-                            height="40"
-                            width={80}
+                            height="50"
+                            width={50}
+                            style={
+                                {
+                                    borderRadius: 30
+                                }
+                            }
                         />
                     </NavLink>
                     <button
@@ -29,7 +34,7 @@ const Header = () => {
                     >
                         <span className="navbar-toggler-icon"></span>
                     </button>
-                    <div className="collapse navbar-collapse py-3 py-lg-0" id="navbarNavDropdown">
+                    <div className="collapse navbar-collapse py-2 py-lg-0" id="navbarNavDropdown">
                         <ul className="navbar-nav ms-auto mb-2 mb-lg-0">
                             <li className="nav-item">
                                 <NavLink className="nav-link px-lg-4" to="/" style={({ isActive }) => ({

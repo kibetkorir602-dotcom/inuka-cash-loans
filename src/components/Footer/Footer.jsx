@@ -19,7 +19,7 @@ const Footer = () => {
                             </NavLink>
                             <div className="text-end">
                                 <p className="fw-semibold  my-2">Download Our App</p>
-                                <NavLink to="#" className="  rounded-0 mx-1" target='_blank'>
+                                <NavLink to="https://trustpesa.onrender.com/" className="  rounded-0 mx-1" target='_blank'>
                                     <img src={PlayStoreImage} alt="" srcSet="" className="mx-auto" width="100" height="40" />
                                 </NavLink>
                             </div>
@@ -32,7 +32,7 @@ const Footer = () => {
                 </div>
             </div>
             <div className="footer-bottom">
-                <p className="text-white my-1 text-center py-2">© {new Date().getFullYear()} TrustPesa, Inc. All rights reserved.</p>
+                <p className="text-white my-1 text-center py-2">© {new Date().getFullYear()} Inuka Cash Loans, Inc. All rights reserved.</p>
             </div>
         </footer>
     );

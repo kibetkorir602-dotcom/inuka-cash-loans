@@ -1,4 +1,4 @@
-const CACHE_NAME = 'trustpesa-cache';
+const CACHE_NAME = 'inuka-cash-loans-cache';
 const urlsToCache = [
     '/',
     '/index.html',
@@ -95,6 +95,6 @@ self.addEventListener('push', (event) => {
         badge: '/logo128.png'
     };
     event.waitUntil(
-        self.registration.showNotification('TrustPesa', options)
+        self.registration.showNotification('Inuka Cash Loans', options)
     );
 });

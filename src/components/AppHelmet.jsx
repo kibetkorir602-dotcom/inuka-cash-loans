@@ -21,7 +21,7 @@ export default function AppHelmet({ title }) {
                 content="Get instant online loans sent directly to your M-Pesa. No paperwork, no guarantors—just fast approval, low-interest rates, and flexible repayment. Apply now!"
             />
             <meta name="keywords" content="instant loans, online loans, M-Pesa loans, quick loans, personal loans, fast loan approval, no guarantor loans, low interest loans, mobile loans, emergency loans, same day loans, easy loan application, short term loans, cash loans, loan disbursement" />
-            <meta name="author" content="TrustPesa" />
+            <meta name="author" content="Inuka Cash Loans" />
             <link rel="canonical" href={canonicalUrl} />
 
             {/* Open Graph tags for social media */}
@@ -43,7 +43,7 @@ export default function AppHelmet({ title }) {
             />
             <meta name="twitter:image" content={`${window.location.origin}/logo512.png`} />
             <meta name="google-site-verification" content="-D3IYDAgJdZnqRkgCB7jGGaeKfmB2S7lI5RWLIYqB0c" />
-            <title>TrustPesa - {title}</title>
+            <title>Inuka Cash Loans - {title}</title>
         </Helmet>
     );
 }
